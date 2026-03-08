@@ -97,28 +97,31 @@ const CATEGORIES: Record<string, MainCategory> = {
   ACTIVITIES: {
     id: 'activities',
     name: 'Activities',
-    icon: '⛷️',
-    bg: 'bg-[#B3E5FC]', // Icy Blue
-    btn: 'bg-blue-500',
+    icon: '🌸',
+    bg: 'bg-[#DCEDC8]', // Light Green
+    btn: 'bg-green-500',
     subCategories: [
       {
         id: 'sports',
-        name: 'Winter Sports',
+        name: 'Spring Sports',
         words: [
-          { en: 'Ice Skating', ar: 'التَّزَلُّجُ', tr: 'At-tazalluj', ph: '(at-ta-zal-looj)', emoji: '⛸️' },
-          { en: 'Skiing', ar: 'التَّزَلُّجُ عَلَى الْجَلِيدِ', tr: 'At-tazalluj \'ala al-jalid', ph: '(at-ta-zal-looj a-la al-ja-leed)', emoji: '⛷️' },
+          { en: 'Soccer', ar: 'كُرَةُ الْقَدَمِ', tr: 'Kurat al-qadam', ph: '(koo-rat al-qa-dam)', emoji: '⚽' },
+          { en: 'Swimming', ar: 'السِّبَاحَةُ', tr: 'As-sibaha', ph: '(as-si-baa-ha)', emoji: '🏊' },
+          { en: 'Tennis', ar: 'التَّنِسُ', tr: 'At-tanis', ph: '(at-ta-nis)', emoji: '🎾' },
+          { en: 'Running', ar: 'الْجَرْيُ', tr: 'Al-jaryu', ph: '(al-jar-yoo)', emoji: '🏃' },
+          { en: 'Cycling', ar: 'رُكُوبُ الدَّرَّاجَةِ', tr: 'Rukub ad-darraja', ph: '(roo-koob ad-dar-raa-ja)', emoji: '🚴' },
         ]
       },
       {
-        id: 'winter_fun',
-        name: 'Winter Fun',
+        id: 'spring_fun',
+        name: 'Spring Fun',
         words: [
-          { en: 'Snow', ar: 'ثَلْجٌ', tr: 'Thalj', ph: '(thalj)', emoji: '❄️' },
-          { en: 'Snowman', ar: 'رَجُلُ ثَلْجٍ', tr: 'Rajul thalj', ph: '(ra-jool thalj)', emoji: '☃️' },
-          { en: 'Penguin', ar: 'بَطْرِيقٌ', tr: 'Batriq', ph: '(bat-reeq)', emoji: '🐧' },
-          { en: 'Cold', ar: 'بَارِدٌ', tr: 'Barid', ph: '(baa-rid)', emoji: '🥶' },
-          { en: 'Hot Chocolate', ar: 'شُوكُولَاتَةٌ سَاخِنَةٌ', tr: 'Shukulata sakhina', ph: '(shoo-koo-laa-ta saa-khi-na)', emoji: '☕' },
-          { en: 'Gloves', ar: 'قُفَّازَاتٌ', tr: 'Quffazat', ph: '(qoof-faa-zaat)', emoji: '🧤' }
+          { en: 'Flowers', ar: 'زُهُورٌ', tr: 'Zuhur', ph: '(zoo-hoor)', emoji: '🌸' },
+          { en: 'Butterfly', ar: 'فَرَاشَةٌ', tr: 'Farasha', ph: '(fa-raa-sha)', emoji: '🦋' },
+          { en: 'Rain', ar: 'مَطَرٌ', tr: 'Matar', ph: '(ma-tar)', emoji: '🌧️' },
+          { en: 'Kite', ar: 'طَائِرَةٌ وَرَقِيَّةٌ', tr: "Ta'ira waraqiyya", ph: '(taa-i-ra wa-ra-qiy-ya)', emoji: '🪁' },
+          { en: 'Picnic', ar: 'نُزْهَةٌ', tr: 'Nuzha', ph: '(nooz-ha)', emoji: '🧺' },
+          { en: 'Garden', ar: 'حَدِيقَةٌ', tr: 'Hadiqa', ph: '(ha-dee-qa)', emoji: '🌻' },
         ]
       }
     ]
